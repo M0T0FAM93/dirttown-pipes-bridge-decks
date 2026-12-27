@@ -1,14 +1,14 @@
 {
   "id": "rp_crossings",
   "title": "Pipes & Bridge Decks",
-  "description": "16 bell and spigot pipes in Materials, plus 16 dirt and gravel bridge decks. Flow test included.",
+  "description": "16 concrete pipes in Materials, $50–$500 each. Flow included. 16 bridge decks in Attachments.",
   "info": "Multiplayer test   /   32 pieces",
   "kind": "native",
   "extendedLuau": true,
-  "version": "3.0.0",
+  "version": "3.0.1",
   "beta": false,
   "workshop": "3864476681",
   "warning": "Use a fresh site without stock pipes. Flow and burial are being tested on up to five 1.8 × 3 m sections. Host reload passed. Guest sync is unverified. Use one copy only. Remove the older Workshop pack if installed.",
-  "sha256": "18849c82176a9429220f4917e679ae06c5d6e3bd0a62e9b3901987ef4bd1059a",
+  "sha256": "466997d15330a3b9580d7a8cc585ca338e1a6e9f42d11a45f7392655b7370aa6",
   "repository": "dirttown-pipes-bridge-decks"
 }

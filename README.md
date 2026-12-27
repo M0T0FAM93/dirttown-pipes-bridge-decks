@@ -11,8 +11,19 @@
 
 ## Multiplayer test
 
-- Install this pack with launcher 1.4.0 on Steam build 27535554. It includes the native flow plug-in and turns on Extended Luau for all mod scripts. Only play with people and mods you trust.
+- Install this pack with launcher 1.4.1 on Steam build 27535554. It includes the native flow plug-in and turns on Extended Luau for all mod scripts. Only play with people and mods you trust.
 - Start a fresh site without stock pipes. Use up to five **1.8 × 3 m** sections on a level bed with the bells facing the same way. Check alignment before pushing dirt over them.
 - I tested the buried crossing as host. All four joints came back connected after a reload and water came out the other side. I'm still testing what the joining player sees. Other sizes are for placement.
 - Use one copy. Unsubscribe from the Workshop version before switching to this one. Everyone needs the same files.
 - Thanks to Dandily for [Dans Concretes](https://steamcommunity.com/sharedfiles/filedetails/?id=3856834040) and veilednet for [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader).
+
+## Price per section
+
+| Diameter | 1.22 m | 2.44 m | 3 m |
+|---|---:|---:|---:|
+| 0.9 m | $50 | $85 | — |
+| 1.2 m | $75 | $125 | — |
+| 1.8 m | $110 | $180 | $220 |
+| 2.4 m | $150 | $250 | $305 |
+| 3.0 m | $200 | $325 | $400 |
+| 3.6 m | $250 | $410 | $500 |
