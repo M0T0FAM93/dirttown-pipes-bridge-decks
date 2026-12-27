@@ -1,16 +1,18 @@
 # Pipes & Bridge Decks
 
-![Dirt Town](game.jpg)
+[Download Dirt Town Mod Launcher for Windows](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/DirtTownModLauncher.exe)
 
-[Download Dirt Town Mod Launcher for Windows](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/DirtTownModLauncher.exe) and choose **Pipes & Bridge Decks** in the library. Close Dirt Town before changing mods.
+![Pipes & Bridge Decks](game.jpg)
 
-- 16 pipe sections from 0.9 to 3.6 m in diameter.
-- Dirt and gravel bridge decks. Choose 4 or 6 m wide in lengths of 4, 8 or 12 m. The 8 m wide decks come in 4 and 8 m lengths.
-- Place them by hand or use the optional pipe alignment script. The script needs Extended Luau on a trusted host.
-- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864476681) also works. Pick one install method.
+- 16 round concrete sections with bell and spigot ends. I recessed the two lift points so nothing sticks up.
+- Look under **Materials** at the Forward Station for the pipes. The 16 dirt and gravel decks are under **Attachments**.
+- Diameters run from 0.9 to 3.6 m. All six sizes come in 1.22 and 2.44 m lengths. The four largest also come in 3 m.
+- The 4 and 6 m wide decks come in 4, 8 and 12 m lengths. The 8 m wide decks come in 4 and 8 m lengths.
 
-Thanks to [Dandily for Dans Concretes](https://steamcommunity.com/sharedfiles/filedetails/?id=3856834040) for the inspiration.
+## Multiplayer test
 
-**Manual install** — Extract the rp_crossings folder into the profile mods folder shown on the game’s Mods page.
-
-[Download the ZIP](https://github.com/M0T0FAM93/dirttown-pipes-bridge-decks/releases/latest)
+- Install this pack with launcher 1.4.0 on Steam build 27535554. It includes the native flow plug-in and turns on Extended Luau for all mod scripts. Only play with people and mods you trust.
+- Start a fresh site without stock pipes. Use up to five **1.8 × 3 m** sections on a level bed with the bells facing the same way. Check alignment before pushing dirt over them.
+- I tested the buried crossing as host. All four joints came back connected after a reload and water came out the other side. I'm still testing what the joining player sees. Other sizes are for placement.
+- Use one copy. Unsubscribe from the Workshop version before switching to this one. Everyone needs the same files.
+- Thanks to Dandily for [Dans Concretes](https://steamcommunity.com/sharedfiles/filedetails/?id=3856834040) and veilednet for [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader).

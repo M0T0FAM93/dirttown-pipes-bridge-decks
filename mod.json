@@ -1,14 +1,14 @@
 {
   "id": "rp_crossings",
   "title": "Pipes & Bridge Decks",
-  "description": "16 round concrete pipes and 16 dirt or gravel decks. This version is in Attachments and doesn’t carry water.",
-  "info": "32 pieces   /   8 deck sizes",
+  "description": "16 bell and spigot pipes in Materials, plus 16 dirt and gravel bridge decks. Flow test included.",
+  "info": "Multiplayer test   /   32 pieces",
   "kind": "native",
   "extendedLuau": true,
-  "version": "2.0.0",
+  "version": "3.0.0",
   "beta": false,
   "workshop": "3864476681",
-  "warning": "Pipe alignment uses Extended Luau.",
-  "sha256": "fcfb52c62f442dab7b635244ffd98ceadd33e9a4cbd794bd2ea2b28485d3d13b",
+  "warning": "Use a fresh site without stock pipes. Flow and burial are being tested on up to five 1.8 × 3 m sections. Host reload passed. Guest sync is unverified. Use one copy only. Remove the older Workshop pack if installed.",
+  "sha256": "18849c82176a9429220f4917e679ae06c5d6e3bd0a62e9b3901987ef4bd1059a",
   "repository": "dirttown-pipes-bridge-decks"
 }
