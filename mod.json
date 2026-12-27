@@ -5,10 +5,10 @@
   "info": "Multiplayer test   /   32 pieces",
   "kind": "native",
   "extendedLuau": true,
-  "version": "3.0.1",
+  "version": "3.0.2",
   "beta": false,
   "workshop": "3864476681",
-  "warning": "Use a fresh site without stock pipes. Flow and burial are being tested on up to five 1.8 × 3 m sections. Host reload passed. Guest sync is unverified. Use one copy only. Remove the older Workshop pack if installed.",
-  "sha256": "466997d15330a3b9580d7a8cc585ca338e1a6e9f42d11a45f7392655b7370aa6",
+  "warning": "For flow and burial, use up to five 1.8 × 3 m sections on a level bed without stock pipes. Supports the standard and XL grids. Match versions on both PCs. Guest sync still needs testing. Use only one copy of the pack.",
+  "sha256": "c05f3ad4a9ccfdcd7002a94c398adbdf6172df23b37a72f999e5569d0b8381af",
   "repository": "dirttown-pipes-bridge-decks"
 }
