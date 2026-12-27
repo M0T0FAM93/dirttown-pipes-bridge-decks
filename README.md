@@ -11,8 +11,8 @@
 
 ## Multiplayer test
 
-- Install this pack with launcher 1.4.1 on Steam build 27535554. It includes the native flow plug-in and turns on Extended Luau for all mod scripts. Only play with people and mods you trust.
-- Start a fresh site without stock pipes. Use up to five **1.8 × 3 m** sections on a level bed with the bells facing the same way. Check alignment before pushing dirt over them.
+- Install this pack with launcher 1.7.1 or newer on Steam build 27535554. It includes the native flow plug-in and turns on Extended Luau for all mod scripts. Only play with people and mods you trust.
+- Start a fresh site without stock pipes. Version 3.0.2 adds support for the half-metre terrain grid on High Country XL. Use up to five **1.8 × 3 m** sections on a level bed with the bells facing the same way. Check alignment before pushing dirt over them.
 - I tested the buried crossing as host. All four joints came back connected after a reload and water came out the other side. I'm still testing what the joining player sees. Other sizes are for placement.
 - Use one copy. Unsubscribe from the Workshop version before switching to this one. Everyone needs the same files.
 - Thanks to Dandily for [Dans Concretes](https://steamcommunity.com/sharedfiles/filedetails/?id=3856834040) and veilednet for [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader).
