@@ -2,7 +2,7 @@
 
 ![Dirt Town](game.jpg)
 
-[Download RepoReaper for Windows](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/RepoReaper.exe) and choose **Pipes & Bridge Decks** in the library. Close Dirt Town before changing mods.
+[Download Dirt Town Mod Launcher for Windows](https://github.com/M0T0FAM93/dirttown-mod-launcher/releases/latest/download/DirtTownModLauncher.exe) and choose **Pipes & Bridge Decks** in the library. Close Dirt Town before changing mods.
 
 - 16 pipe sections from 0.9 to 3.6 m in diameter.
 - Dirt and gravel bridge decks. Choose 4 or 6 m wide in lengths of 4, 8 or 12 m. The 8 m wide decks come in 4 and 8 m lengths.
