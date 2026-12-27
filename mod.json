@@ -1,13 +1,14 @@
 {
   "id": "rp_crossings",
   "title": "Pipes & Bridge Decks",
-  "description": "Pick your pipe diameter and span the creek with a dirt or gravel deck.",
+  "description": "16 round concrete pipes and 16 dirt or gravel decks. This version is in Attachments and doesn’t carry water.",
   "info": "32 pieces   /   8 deck sizes",
   "kind": "native",
+  "extendedLuau": true,
   "version": "2.0.0",
   "beta": false,
   "workshop": "3864476681",
-  "warning": "Optional pipe alignment needs extended Luau. Only enable it for trusted scripts.",
+  "warning": "Pipe alignment uses Extended Luau.",
   "sha256": "fcfb52c62f442dab7b635244ffd98ceadd33e9a4cbd794bd2ea2b28485d3d13b",
   "repository": "dirttown-pipes-bridge-decks"
 }
